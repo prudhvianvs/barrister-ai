@@ -28,6 +28,9 @@ from barrister_ai.query_processing.router import route_query
 
 QueryProcessor = Callable[[str], dict[str, Any]]
 
+# Backwards-compatible alias: ``barrister_ai.api`` and older tests import this name.
+process_query = route_query
+
 
 class QueryRequest(BaseModel):
     """Request payload for the legal query endpoint."""
